@@ -13,4 +13,4 @@
 </ol>
 
 <h3>Ora la vostra App sul profilo Facebook Developer è correttamente configurata!</h3>
-<p><a href="">Torna alla Home della wiki</a></p>
+<p><a href="https://github.com/thedarkknight197/Facebook-PHP-SDK-Altervista/wiki">Torna alla Home della wiki</a></p>
