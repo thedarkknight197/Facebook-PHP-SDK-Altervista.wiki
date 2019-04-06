@@ -1,0 +1,1 @@
+Download Facebook folder from <a href="https://github.com/facebook/php-graph-sdk?fbclid=IwAR3RwWOfX8BJ-APTpaekzIe1OYca3WoUCWAoll2CfLhVH9JCLIlW0USNDL0">Facebook-sdk GitHub Repo</a> and put in the directory where you downloaded this repo source code.
