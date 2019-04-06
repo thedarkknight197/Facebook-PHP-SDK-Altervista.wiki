@@ -4,7 +4,7 @@
 This is a guide to help people to build their first web site / Facebook Application give them a simple example how connect to Facebook using PHP language in back-end and Facebook-graph-sdk to give some information about users from Facebook.<br/><br/>
 The code help:
 <ul>
-<li>Log-in using information give from Facebook <u><b>with-out</b></u> save User Data;</li>
+<li>Log-in using information give from Facebook <u><b>without</b></u> save User Data;</li>
 </ul>
 
 Lint to Wiki:<br/>
