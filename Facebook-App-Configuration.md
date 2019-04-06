@@ -13,3 +13,4 @@
 </ol>
 
 <h3>Ora la vostra App sul profilo Facebook Developer è correttamente configurata!</h3>
+<p><a href="">Torna alla Home della wiki</a></p>
