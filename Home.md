@@ -6,3 +6,6 @@ Al momento i sorgenti permettono di:
 <ul>
 <li>Loggarsi usando le informazioni ricevute da Facebook <u><b>senza</b></u> memorizzare i dati degli utenti;</li>
 </ul>
+
+Scorciatoia Wiki:<br/>
+- <a href="https://github.com/thedarkknight197/Facebook-PHP-SDK-Altervista/wiki/Facebook-App-Configuration">Configurazione Facebook App;
